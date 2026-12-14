@@ -1,0 +1,27 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset splits and large raw dataset
+dataset/PlantVillage/*
+dataset/train/*
+dataset/validation/*
+dataset/test/*
+!dataset/PlantVillage/.gitkeep
+!dataset/train/.gitkeep
+!dataset/validation/.gitkeep
+!dataset/test/.gitkeep
+
+# Trained model binaries and SQLite database
+models/*.keras
+models/*.h5
+database/*.db
+database/*.db-journal
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db

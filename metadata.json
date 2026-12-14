@@ -1,0 +1,6 @@
+{
+  "name": "AI-Based Plant Disease Detection System",
+  "description": "Healthy Plants, Prosperous Future. Intelligent plant leaf disease detection, pathology guide, SQLite prediction history, and complete Python TensorFlow/Streamlit project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

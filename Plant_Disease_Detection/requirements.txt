@@ -1,0 +1,8 @@
+# Core dependencies for AI-Based Plant Disease Detection System (Python 3.11, Windows 10/11)
+streamlit==1.39.0
+tensorflow==2.17.0
+numpy==1.26.4
+pandas==2.2.3
+pillow==10.4.0
+matplotlib==3.9.2
+scikit-learn==1.5.2
